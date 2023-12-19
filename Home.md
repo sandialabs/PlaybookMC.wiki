@@ -1,4 +1,4 @@
-April 2023 slideshow introducing code: [OlsonCEMeNT_TST2023_PlaybookMC_v3-SAND2023-02913PE.pptx.pdf](uploads/5c8fca78fbbd59c9b2c3fca87776e112/OlsonCEMeNT_TST2023_PlaybookMC_v3-SAND2023-02913PE.pptx.pdf)
+April 2023 slideshow introducing code: [OlsonCEMeNT_TST2023_PlaybookMC_v3-SAND2023-02913PE.pptx.pdf](https://github.com/sandialabs/PlaybookMC/files/13719708/OlsonCEMeNT_TST2023_PlaybookMC_v3-SAND2023-02913PE.pptx.pdf)
 
 PlaybookMC key dates:
  - First commit at Sandia National Laboratories: November 16, 2016.
