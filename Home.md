@@ -1,5 +1,7 @@
 April 2023 slideshow introducing code: [OlsonCEMeNT_TST2023_PlaybookMC_v3-SAND2023-02913PE.pptx.pdf](uploads/5c8fca78fbbd59c9b2c3fca87776e112/OlsonCEMeNT_TST2023_PlaybookMC_v3-SAND2023-02913PE.pptx.pdf)
 
+The first commit to PlaybookMC at Sandia National Laboratories was on November 16, 2016.  The first open-source release was on December 19, 2023.
+
 PlaybookMC Authorship Contributors (as of 12/19/2023):
 
 - Aaron Olson (2016-present, SNL): Primary author
