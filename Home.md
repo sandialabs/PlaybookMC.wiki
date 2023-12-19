@@ -4,14 +4,14 @@ PlaybookMC key dates:
  - First commit at Sandia National Laboratories: November 16, 2016.
  - First open-source release: December 19, 2023.
 
-PlaybookMC Authorship Contributors (as of 12/19/2023):
+PlaybookMC Authorship Contributors:
 
 - Aaron Olson (2016-present, SNL): Primary author
 - Emily Vu (2018-2021, SNL/UCB/UM): Various features of 1D SpecialMonteCarloDrivers; initial implementation of various multi-D geometry types
 - Dan Bolintineanu (2020-present, SNL): Various 3D geometry features/debugging/refactoring 
 - Dominic Lioce (2023, SNL/UCB): Added 3D CLS/LRP, dimensional emulation, and various Counterpart data
 
-PlaybookMC Publication Contributions (as of 12/19/2023):
+PlaybookMC Publication Contributions:
 - Peer-reviewed journal papers
     - E.H. Vu, A.J. Olson. “A limited-memory framework for Conditional Point Sampling for radiation transport in 1D stochastic media.” Nuclear Science and Engineering, DOI: 10.1080/00295639.2022.2116378, https://doi.org/10.1080/00295639.2022.2116378 (November, 2022).
     - E. Vu, A.J. Olson. “Conditional Point Sampling: A stochastic media transport algorithm with full geometric sampling memory.” Journal of Quantitative Spectroscopy and Radiative Transfer, vol. 272, article 107767, ISSN 0022-4073, https://www.sciencedirect.com/science/article/pii/S0022407321002600 (September, 2021).
