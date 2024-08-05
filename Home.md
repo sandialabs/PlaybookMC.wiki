@@ -7,10 +7,10 @@ PlaybookMC key dates:
 PlaybookMC Authorship Contributors:
 
 - Aaron Olson (2016-present, SNL): Primary author
-- Emily Vu (2018-2021, SNL/UCB/UM): Various features of 1D SpecialMonteCarloDrivers; initial implementation of various multi-D geometry types
-- Dan Bolintineanu (2020-present, SNL): Various 3D geometry features/debugging/refactoring 
+- Emily Vu (2018-2021, SNL/UCB/UM): Features of 1D SpecialMonteCarloDrivers; initial implementation of several multi-D geometry types
+- Dan Bolintineanu (2020-present, SNL): Added/edited 3D geometry capabilities 
 - Dominic Lioce (2023, SNL/UCB): Added 3D CLS/LRP, dimensional emulation, and various Counterpart data
-- Revolution Rivera-Felix (2024, SNL/TTU): Contributions to Counterparts data
+- Revolution Rivera-Felix (2024, SNL/TTU): Reformatted Counterpart data
 
 PlaybookMC Publication Contributions:
 - Peer-reviewed journal papers
