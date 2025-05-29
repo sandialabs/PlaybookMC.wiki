@@ -10,7 +10,8 @@ PlaybookMC Authorship Contributors:
 - Emily Vu (2018-2021, SNL/UCB/UM): Added/edited 1D CLS/LRP/Alg.C/CoPS and 3D geometry capabilities
 - Dan Bolintineanu (2020-present, SNL): Added/edited 3D geometry capabilities 
 - Dominic Lioce (2023, SNL/UCB): Added 3D CLS/LRP, dimensional emulation, and various Counterpart data
-- Revolution Rivera-Felix (2024, SNL/TTU): Reformatted Counterpart data
+- Revolution Rivera-Felix (2024-present, SNL/TTU): CompareOutputsDataAnalysis class and various Counterpart data
+- Alec Shelley (2025, Stanford): N-ary Markovian spatial correlations
 
 PlaybookMC Publication Contributions:
 - Peer-reviewed journal papers
