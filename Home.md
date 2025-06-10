@@ -15,6 +15,7 @@ PlaybookMC Authorship Contributors:
 
 PlaybookMC Publication Contributions:
 - Peer-reviewed journal papers
+    - D. Lioce, A.J. Olson, A.K. Prinja. “Emulation of radiation transport in 3D stochastic media using 1D planar Monte Carlo stochastic media radiation transport algorithms.” Journal of Quantitative Spectroscopy and Radiative Transfer, vol. 345, article 109507, ISSN 0022-4073, https://doi.org/10.1016/j.jqsrt.2025.109507 (November, 2025)
     - E.H. Vu, A.J. Olson. “A limited-memory framework for Conditional Point Sampling for radiation transport in 1D stochastic media.” Nuclear Science and Engineering, DOI: 10.1080/00295639.2022.2116378, https://doi.org/10.1080/00295639.2022.2116378 (November, 2022).
     - E. Vu, A.J. Olson. “Conditional Point Sampling: A stochastic media transport algorithm with full geometric sampling memory.” Journal of Quantitative Spectroscopy and Radiative Transfer, vol. 272, article 107767, ISSN 0022-4073, https://www.sciencedirect.com/science/article/pii/S0022407321002600 (September, 2021).
 - Peer-reviewed transactions/conference papers
