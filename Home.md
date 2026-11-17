@@ -4,13 +4,16 @@ PlaybookMC key dates:
  - First commit at Sandia National Laboratories: November 16, 2016.
  - First open-source release: December 19, 2023.
 
-PlaybookMC Authorship Contributors:
+PlaybookMC Current Authorship Contributors:
 
 - Aaron Olson (2016-present, SNL): Primary author
-- Emily Vu (2018-2021, SNL/UCB/UM): Added/edited 1D CLS/LRP/Alg.C/CoPS and 3D geometry capabilities
 - Dan Bolintineanu (2020-present, SNL): Added/edited 3D geometry capabilities 
-- Dominic Lioce (2023, SNL/UCB): Added 3D CLS/LRP, dimensional emulation, and various Counterpart data
-- Revolution Rivera-Felix (2024-present, SNL/TTU): CompareOutputsDataAnalysis class and various Counterpart data
+- Dominic Lioce (2023, 2026-present, SNL/UCB): Added 3D CLS/LRP, dimensional emulation, and various Counterpart data
+
+PlaybookMC Past Authorship Contributors:
+
+- Emily Vu (2018-2021, SNL/UCB/UM): Added/edited 1D CLS/LRP/Alg.C/CoPS and 3D geometry capabilities
+- Revolution Rivera-Felix (2024-2025, SNL/TTU): CompareOutputsDataAnalysis class and various Counterpart data
 - Alec Shelley (2025, Stanford): N-ary Markovian spatial correlations
 
 PlaybookMC Publication Contributions:
@@ -19,6 +22,7 @@ PlaybookMC Publication Contributions:
     - E.H. Vu, A.J. Olson. “A limited-memory framework for Conditional Point Sampling for radiation transport in 1D stochastic media.” Nuclear Science and Engineering, DOI: 10.1080/00295639.2022.2116378, https://doi.org/10.1080/00295639.2022.2116378 (November, 2022).
     - E. Vu, A.J. Olson. “Conditional Point Sampling: A stochastic media transport algorithm with full geometric sampling memory.” Journal of Quantitative Spectroscopy and Radiative Transfer, vol. 272, article 107767, ISSN 0022-4073, https://www.sciencedirect.com/science/article/pii/S0022407321002600 (September, 2021).
 - Peer-reviewed transactions/conference papers
+    - C.D. Mayer, R.B. Lehoucq, A.J. Olson. “Tensor approximation of quantities related to adjoint angular flux.” Trans. Am. Nucl. Soc. Volume 134, Number 1, Pages 324-327, Denver, CO (2026)
     - A.J. Olson, L. Kersting, K. Bossler, R. Rivera-Felix. “A hierarchy of parallel-robust stochastic media radiation transport models.” Proc. Int. Conf. on Math. And Comp. Meth. Apl. To Nuc. Sci. and Eng. Denver, Colorado, USA (2025)
     - D. Lioce, A.J. Olson, K.B. Clements, A.K. Prinja, T.S. Palmer, “An analysis of two variance deconvolution approaches for stochastic media radiation transport using Conditional Point Sampling” Trans. Am. Nucl. Soc. Washington, D.C. (2023)
     - A.J. Olson, A.K. Prinja. “Equivalence of Conditional Point Sampling with the atomic mix approximation and Chord Length Sampling when using simple user options.” Proc. Int. Conf. on Math. And Comp. Meth. Apl. To Nuc. Sci. and Eng. Niagara Falls, Ontario, Canada (2023)
